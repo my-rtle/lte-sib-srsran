@@ -1,0 +1,13 @@
+carrier	band	earfcn	DL_MHz	bw	sibs	status	loadable
+SKT	B1	275	2137.5	15	sib1,sib2,sib3,sib5	완전	True
+SKT	B3	1350	1820.0	20	sib1,sib2,sib3,sib5	완전	True
+SKT	B5	2500	879.0	10	sib1,sib2,sib3,sib5	완전	True
+SKT	B7	3200	2665.0	10	sib1,sib2,sib3,sib5	완전	True
+SKT	B7	2850	2630.0	20	sib3	부분	False
+KT	B3	1550	1840.0	20	sib1,sib2,sib3,sib5	완전	True
+KT	B3	1694	1854.4	10	sib1,sib2,sib3,sib5	완전	True
+KT	B8	3743	954.3	10	sib1,sib2,sib3,sib5	완전	True
+KT	B1	475	2157.5	15	-	미수신	False
+LGU	B1	100	2120.0	20	sib1,sib2,sib3,sib5	완전	True
+LGU	B5	2600	889.0	10	sib1,sib2,sib3,sib5	완전	True
+LGU	B7	3050	2650.0	20	sib1,sib2,sib3,sib5	완전	True

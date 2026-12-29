@@ -1,0 +1,25 @@
+{
+  "carrier": "SKT",
+  "earfcn": "2500",
+  "band": "B5",
+  "bw": "10",
+  "pcap": "SKT_B5_earfcn2500.pcap",
+  "pcap_sha256": "389953c835ee86406d22ff8280d9bb6d9aba5bc2252bc8b1f539017796ffc1ee",
+  "tshark": "TShark (Wireshark) 3.6.2 (Git v3.6.2 packaged as 3.6.2-2)",
+  "generated_utc": "2026-12-29T02:15:26Z",
+  "sibs_observed": [
+    "sib1",
+    "sib2",
+    "sib3",
+    "sib5"
+  ],
+  "sib_source_frame": {
+    "sib1": "2",
+    "sib3": "8",
+    "sib2": "400",
+    "sib5": "456"
+  },
+  "srsenb_loadable": true,
+  "sched_dropped_sibs": [],
+  "mapping_rule_version": "2026-12-28b"
+}

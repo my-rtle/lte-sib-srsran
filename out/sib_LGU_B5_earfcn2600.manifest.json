@@ -1,0 +1,25 @@
+{
+  "carrier": "LGU",
+  "earfcn": "2600",
+  "band": "B5",
+  "bw": "10",
+  "pcap": "LGU_B5_earfcn2600.pcap",
+  "pcap_sha256": "fc330b341a323c262c2584f10d679619d1915c923979c4953d8b973aa1514d11",
+  "tshark": "TShark (Wireshark) 3.6.2 (Git v3.6.2 packaged as 3.6.2-2)",
+  "generated_utc": "2026-12-29T04:37:05Z",
+  "sibs_observed": [
+    "sib1",
+    "sib2",
+    "sib3",
+    "sib5"
+  ],
+  "sib_source_frame": {
+    "sib1": "18",
+    "sib3": "245",
+    "sib5": "245",
+    "sib2": "309"
+  },
+  "srsenb_loadable": true,
+  "sched_dropped_sibs": [],
+  "mapping_rule_version": "2026-12-28b"
+}

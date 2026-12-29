@@ -1,0 +1,6 @@
+# 원시 pcap은 실사용자 트래픽을 포함하므로 공개하지 않는다
+captures/
+*.pcap
+*.pcap.pci
+.tmpout/
+_scan.log
